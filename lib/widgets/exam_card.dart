@@ -39,17 +39,18 @@ class ExamCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isPast = exam.dateTime.isBefore(DateTime.now());
-    final accent = isPast ? const Color(0xFF8A9199) : const Color(0xFF315B7D);
-    final background =
-        isPast ? const Color(0xFFF1F3F4) : const Color(0xFFEAF2F8);
+    final accent = isPast ? const Color(0xFF8FA5B3) : const Color(0xFF4F97C7);
+    final background = isPast
+        ? const Color(0xFFF1F5F7)
+        : const Color(0xFFEAF6FC);
 
     return Card(
-      elevation: 1.5,
+      elevation: 1,
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
       color: background,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
-        side: BorderSide(color: accent.withValues(alpha: 0.35)),
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: accent.withValues(alpha: 0.24)),
       ),
       child: InkWell(
         borderRadius: BorderRadius.circular(14),
@@ -70,9 +71,31 @@ class ExamCard extends StatelessWidget {
                           ),
                     ),
                   ),
-                  Icon(
-                    isPast ? Icons.check_circle_outline : Icons.schedule,
-                    color: accent,
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+                    decoration: BoxDecoration(
+                      color: accent.withValues(alpha: 0.12),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          isPast ? Icons.check_circle_outline : Icons.schedule,
+                          size: 15,
+                          color: accent,
+                        ),
+                        const SizedBox(width: 4),
+                        Text(
+                          isPast ? 'Поминат' : 'Претстоен',
+                          style: TextStyle(
+                            color: accent,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),

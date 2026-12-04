@@ -14,7 +14,22 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Распоред за испити',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF315B7D)),
+        scaffoldBackgroundColor: const Color(0xFFF4F9FC),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF89CFF0),
+          primary: const Color(0xFF5B9FCF),
+          surface: Colors.white,
+        ),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Color(0xFFB9DCF4),
+          foregroundColor: Color(0xFF315E7D),
+          elevation: 0,
+          centerTitle: true,
+        ),
+        cardTheme: const CardThemeData(
+          color: Colors.white,
+          surfaceTintColor: Colors.transparent,
+        ),
         useMaterial3: true,
       ),
       home: const ExamListScreen(indexNumber: '231052'),

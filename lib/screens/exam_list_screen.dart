@@ -83,7 +83,6 @@ class ExamListScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text('Распоред за испити - $indexNumber'),
-        centerTitle: true,
       ),
       body: Column(
         children: [
@@ -112,18 +111,25 @@ class ExamListScreen extends StatelessWidget {
               margin: const EdgeInsets.fromLTRB(16, 4, 16, 12),
               padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
               decoration: BoxDecoration(
-                color: const Color(0xFF315B7D),
+                color: const Color(0xFF89CFF0),
                 borderRadius: BorderRadius.circular(30),
+                boxShadow: [
+                  BoxShadow(
+                    color: const Color(0xFF89CFF0).withValues(alpha: 0.28),
+                    blurRadius: 10,
+                    offset: const Offset(0, 4),
+                  ),
+                ],
               ),
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Icon(Icons.quiz_outlined, color: Colors.white),
+                  const Icon(Icons.quiz_outlined, color: Color(0xFF315E7D)),
                   const SizedBox(width: 8),
                   Text(
                     'Вкупно испити: ${sortedExams.length}',
                     style: const TextStyle(
-                      color: Colors.white,
+                      color: Color(0xFF315E7D),
                       fontWeight: FontWeight.w700,
                     ),
                   ),

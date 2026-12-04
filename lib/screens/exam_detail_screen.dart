@@ -47,7 +47,7 @@ class ExamDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isPast = exam.dateTime.isBefore(DateTime.now());
-    final accent = isPast ? const Color(0xFF8A9199) : const Color(0xFF315B7D);
+    final accent = isPast ? const Color(0xFF8FA5B3) : const Color(0xFF4F97C7);
 
     return Scaffold(
       appBar: AppBar(
@@ -56,7 +56,8 @@ class ExamDetailScreen extends StatelessWidget {
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
         child: Card(
-          elevation: 2,
+          color: const Color(0xFFF8FCFF),
+          elevation: 1.5,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
           ),
