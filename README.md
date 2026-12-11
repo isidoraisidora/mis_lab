@@ -20,7 +20,7 @@ samples, guidance on mobile development, and a full API reference.
 ## Screenshots
 
 
-![Exam list](screenshots/Screenshot 2026-12-11 113208.png)
+![Exam list](screenshots/Screenshot-2026-12-11-113208.png)
 
 ![Exam list pt.2](screenshots/Screenshot 2026-12-11 113350.png)
 
