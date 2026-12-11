@@ -5,10 +5,7 @@ import '../widgets/exam_card.dart';
 import 'exam_detail_screen.dart';
 
 class ExamListScreen extends StatelessWidget {
-  const ExamListScreen({
-    super.key,
-    required this.indexNumber,
-  });
+  const ExamListScreen({super.key, required this.indexNumber});
 
   final String indexNumber;
 
@@ -19,7 +16,8 @@ class ExamListScreen extends StatelessWidget {
       rooms: ['Лаб 117', 'Лаб 200АБ'],
     ),
     Exam(
-      subjectName: 'Имплементација на софтверски системи со слободен и отворен код',
+      subjectName:
+          'Имплементација на софтверски системи со слободен и отворен код',
       dateTime: DateTime(2026, 2, 12, 11, 30),
       rooms: ['Лаб 215'],
     ),
@@ -82,7 +80,13 @@ class ExamListScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Распоред за испити - $indexNumber'),
+        title: Text(
+          'Распоред за испити - $indexNumber',
+          style: const TextStyle(
+            fontFamily: 'Roboto',
+            fontWeight: FontWeight.bold,
+          ),
+        ),
       ),
       body: Column(
         children: [

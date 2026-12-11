@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import 'screens/exam_list_screen.dart';
 
 void main() {
@@ -15,6 +16,7 @@ class MyApp extends StatelessWidget {
       title: 'Распоред за испити',
       theme: ThemeData(
         scaffoldBackgroundColor: const Color(0xFFF4F9FC),
+        fontFamily: 'Roboto',
         colorScheme: ColorScheme.fromSeed(
           seedColor: const Color(0xFF89CFF0),
           primary: const Color(0xFF5B9FCF),
@@ -36,6 +38,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
-
-

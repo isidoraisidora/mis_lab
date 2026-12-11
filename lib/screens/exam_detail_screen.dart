@@ -3,10 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/exam.dart';
 
 class ExamDetailScreen extends StatelessWidget {
-  const ExamDetailScreen({
-    super.key,
-    required this.exam,
-  });
+  const ExamDetailScreen({super.key, required this.exam});
 
   final Exam exam;
 
@@ -51,7 +48,10 @@ class ExamDetailScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Детали за испит'),
+        title: const Text(
+          'Детали за испит',
+          style: TextStyle(fontFamily: 'Roboto', fontWeight: FontWeight.bold),
+        ),
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
@@ -73,7 +73,8 @@ class ExamDetailScreen extends StatelessWidget {
                     Expanded(
                       child: Text(
                         exam.subjectName,
-                        style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                        style: Theme.of(context).textTheme.headlineSmall
+                            ?.copyWith(
                               color: accent,
                               fontWeight: FontWeight.bold,
                             ),
@@ -95,7 +96,9 @@ class ExamDetailScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 18),
                 _DetailRow(
-                  icon: isPast ? Icons.check_circle_outline : Icons.timer_outlined,
+                  icon: isPast
+                      ? Icons.check_circle_outline
+                      : Icons.timer_outlined,
                   label: isPast ? 'Статус' : 'Преостанува време',
                   value: isPast ? 'Испитот е поминат' : _remainingTime(),
                   highlight: !isPast,
@@ -140,16 +143,18 @@ class _DetailRow extends StatelessWidget {
               Text(
                 label,
                 style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                      color: Colors.grey.shade700,
-                    ),
+                  color: Colors.grey.shade700,
+                  fontFamily: 'Roboto',
+                  fontWeight: FontWeight.bold,
+                ),
               ),
               const SizedBox(height: 4),
               Text(
                 value,
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: color,
-                      fontWeight: highlight ? FontWeight.bold : FontWeight.w500,
-                    ),
+                  color: color,
+                  fontWeight: highlight ? FontWeight.bold : FontWeight.w500,
+                ),
               ),
             ],
           ),
